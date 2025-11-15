@@ -1,0 +1,6 @@
+@learningcenterplatform_HostAddress = http://localhost:5119
+
+GET {{learningcenterplatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
