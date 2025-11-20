@@ -5,7 +5,7 @@ namespace learningcenterplatform.IAM.Domain.Services;
 
 public interface IUserCommandService
 {
-    Task<(User user, string token)> Handle(string username, string passwordHash);
+    Task<(User user, string token)> Handle(SigInCommand command);
     
     Task Handle(SignUpCommand command);
 }

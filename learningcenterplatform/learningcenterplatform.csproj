@@ -7,7 +7,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="IAM\Interfaces\" />
       <Folder Include="Shared\" />
     </ItemGroup>
 

@@ -1,12 +1,8 @@
-/*using ACME.LearningCenterPlatform.API.IAM.Domain.Model.Aggregates;
-
-using ACME.LearningCenterPlatform.API.IAM.Infrastructure.Persistence.EFC.Configuration.Extensions;
-using ACME.LearningCenterPlatform.API.Profiles.Infrastructure.Persistence.EFC.Configuration.Extensions;
-*/
-    
+   
 using learningcenterplatform.Publishing.Infrastructure.Persistence.EFC.Configuration.Extensions;
 using learningcenterplatform.Shared.Infrastructure.Persistence.EFC.Configuration.Extensions;
 using EntityFrameworkCore.CreatedUpdatedDate.Extensions;
+using learningcenterplatform.IAM.Infrastructure.Persistence.EFC.Configuration.Extensions;
 using Microsoft.EntityFrameworkCore;
 
 namespace learningcenterplatform.Shared.Infrastructure.Persistence.EFC.Configuration;
@@ -48,13 +44,13 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
     {
         base.OnModelCreating(builder);
         // Publishing Context
-        builder.ApplyPublishingConfiguration();
+        builder.ApplyPublishingConfigurations();
 
         // Profiles Context
-        builder.ApplyProfilesConfiguration();
+        //builder.ApplyProfilesConfiguration();
         
         // IAM Context
-        builder.ApplyIamConfiguration();
+        builder.ApplyIanConfiguration();
         
         // General Naming Convention for the database objects
         builder.UseSnakeCaseNamingConvention();
